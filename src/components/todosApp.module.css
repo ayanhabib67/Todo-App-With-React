@@ -1,0 +1,126 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b); /* Dark gradient */
+  color: #f8fafc;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.heading {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #ffffff;
+  letter-spacing: 1px;
+  text-shadow: 0px 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 25px;
+  background: rgba(30, 41, 59, 0.7); 
+  border-radius: 16px;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.3);
+  backdrop-filter: blur(8px);
+  max-width: 650px;
+  width: 100%;
+  margin: 0 auto 20px auto;
+}
+
+.linting {
+  background: rgba(51, 65, 85, 0.9);
+  margin: 15px auto;
+  padding: 18px 20px;
+  border-radius: 12px;
+  max-width: 650px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #f1f5f9;
+  transition: all 0.3s ease-in-out;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.linting:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+.btnWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+  gap: 12px;
+}
+
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: #fff;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+
+@media (max-width: 768px) {
+  .heading {
+    font-size: 2rem;
+  }
+
+  .header {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .linting {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .btnWrapper {
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading {
+    font-size: 1.7rem;
+  }
+
+  .linting {
+    font-size: 1rem;
+    padding: 14px;
+  }
+}
